@@ -1,0 +1,196 @@
+╔════════════════════════════════════════════════════════════════════════════════════════╗
+║                       NAVBAR COMPONENT - VISUAL PREVIEW                                 ║
+╚════════════════════════════════════════════════════════════════════════════════════════╝
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ DESKTOP VIEW (> 1024px)                                                              ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+┌────────────────────────────────────────────────────────────────────────────────────┐
+│                                                                                        │
+│  [📊]                    [📊 Dashboard] [📝 Estimations]                              │
+│  IntiCore                [📄 Quotes]    [🗄️ Master Data]                             │
+│                                                                                        │
+│              ┌────────────────────────────────────────┐                               │
+│              │ 🔍 Search estimations, quotes...      │                               │
+│              └────────────────────────────────────────┘                               │
+│                                                                                        │
+│                                       [🔔] [☀️] [👤 John Doe] │
+│                                        2                                               │
+│                                                                                        │
+└────────────────────────────────────────────────────────────────────────────────────┘
+
+FEATURES:
+  • Logo with brand name
+  • Full navigation with icons and labels
+  • Centered search bar
+  • Notification bell with badge count (2)
+  • Theme toggle (light/dark)
+  • User profile with avatar and name
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ TABLET VIEW (768px - 1024px)                                                         ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+┌────────────────────────────────────────────────────────────────────────┐
+│                                                                          │
+│  [📊 IntiCore]         [🔍 Search...]        [🔔] [☀️] [👤] [☰]        │
+│                                                  2                       │
+│                                                                          │
+└────────────────────────────────────────────────────────────────────────┘
+
+FEATURES:
+  • Logo with text
+  • Search bar (centered, smaller)
+  • All right-side actions visible
+  • Hamburger menu shows navigation links
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ MOBILE VIEW (< 768px)                                                                ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+┌──────────────────────────────────────────┐
+│                                            │
+│  [📊]           [🔔] [☀️] [👤] [☰]        │
+│                   2                        │
+│                                            │
+└──────────────────────────────────────────┘
+
+MOBILE MENU (Slide-out from right):
+┌────────────────────────────┐
+│ Menu                    [×]│
+│                            │
+│ [🔍 Search...]             │
+│                            │
+│ [📊] Dashboard             │
+│ [📝] Estimations           │
+│ [📄] Quotes                │
+│ [🗄️] Master Data           │
+│ ─────────────────────────  │
+│ [👤] Profile               │
+│ [⚙️] Settings              │
+│ [🚪] Logout                │
+└────────────────────────────┘
+
+FEATURES:
+  • Logo icon only
+  • Essential actions visible
+  • Hamburger menu for navigation
+  • Full menu in slide-out drawer
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ DROPDOWN MENUS                                                                       ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+NOTIFICATION DROPDOWN:                 THEME DROPDOWN:
+┌─────────────────────────────┐       ┌─────────────────┐
+│ Notifications               │       │ Theme           │
+│ ───────────────────────────│       │ ───────────────│
+│ ● New quote request    •    │       │ ☀️ Light        │
+│   5 min ago                 │       │ 🌙 Dark         │
+│                             │       │ ⚙️ System       │
+│ ● Estimation approved  •    │       └─────────────────┘
+│   1 hour ago                │
+│                             │
+│ ○ Price update available    │       USER DROPDOWN:
+│   2 hours ago               │       ┌──────────────────────┐
+│ ───────────────────────────│       │ John Doe             │
+│ View all notifications      │       │ john@example.com     │
+└─────────────────────────────┘       │ ────────────────────│
+                                      │ 👤 Profile           │
+                                      │ ⚙️ Settings          │
+                                      │ ────────────────────│
+                                      │ 🚪 Logout            │
+                                      └──────────────────────┘
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ DARK MODE                                                                            ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+┌────────────────────────────────────────────────────────────────────────────────────┐
+│ ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│ ░                                                                                  ░ │
+│ ░ [📊]                   [📊 Dashboard] [📝 Estimations]                         ░ │
+│ ░ IntiCore               [📄 Quotes]    [🗄️ Master Data]                        ░ │
+│ ░                                                                                  ░ │
+│ ░            ┌────────────────────────────────────────┐                          ░ │
+│ ░            │ 🔍 Search estimations, quotes...      │                          ░ │
+│ ░            └────────────────────────────────────────┘                          ░ │
+│ ░                                                                                  ░ │
+│ ░                                      [🔔] [🌙] [👤 John Doe] ░                  │
+│ ░                                       2                                         ░ │
+│ ░                                                                                  ░ │
+│ ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+└────────────────────────────────────────────────────────────────────────────────────┘
+
+  • Dark background colors
+  • Light text for contrast
+  • Moon icon instead of sun
+  • Maintains all functionality
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ INTERACTION STATES                                                                   ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+HOVER STATES:
+  • Navigation buttons: Subtle background color change
+  • Icon buttons: Light background highlight
+  • Dropdown items: Accent color background
+
+ACTIVE STATES:
+  • Current page: Secondary background with accent border
+  • Pressed buttons: Slightly darker shade
+
+FOCUS STATES:
+  • Visible focus ring around focused elements
+  • High contrast for keyboard navigation
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ TECHNICAL SPECIFICATIONS                                                             ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Height: 64px (h-16)
+Position: Sticky (top: 0)
+Z-Index: 50
+Background: Semi-transparent with backdrop blur
+Border: 1px bottom border
+
+Breakpoints:
+  • Mobile: < 768px
+  • Tablet: 768px - 1024px  
+  • Desktop: 1024px - 1280px
+  • Large: > 1280px
+
+Colors:
+  • Primary: Blue (#3b82f6)
+  • Destructive: Red (#ef4444)
+  • Background: White/Dark
+  • Muted: Gray shades
+
+Typography:
+  • Brand: 18px, Bold
+  • Nav links: 14px, Medium
+  • User name: 14px, Medium
+  • Small text: 12px, Regular
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ COMPONENT USAGE                                                                      ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+import Navbar from '@/components/layout/navbar';
+
+<Navbar />
+<Navbar className="custom-class" />
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ STATUS: ✅ PRODUCTION READY                                                          ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
